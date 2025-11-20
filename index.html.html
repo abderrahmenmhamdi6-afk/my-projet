@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CV - Abderrahmen Mhamdi</title>
+<meta name="description" content="CV en ligne d'Abderrahmen Mhamdi, étudiant en sience infirmiers UPSAT Tunis - Compétences, portfolio et contact.">
+<!-- FontAwesome for icons -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<!-- AOS Library for scroll animations -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+<style>
+:root {
+  --primary-color: #4CAF50;
+  --bg-color: #ffffff;
+  --text-color: #333333;
+  --font-stack: Arial, sans-serif;
+}
+body {
+  margin: 0;
+  font-family: var(--font-stack);
+  background: var(--bg-color);
+  color: var(--text-color);
+}
+header {
+  background-image: url("https://images.pexels.com/photos/127873/pexels-photo-127873.jpeg");
+  background-size: cover;
+  background-position: center;
+  height: 80vh;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+header::before {
+  content: "";
+  background: rgba(0, 0, 0, 0.4);
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+}
+header h1 {
+  font-size: 3em;
+  color: #ffffff;
+  z-index: 1;
+  margin: 0;
+}
+header p {
+  color: #f0f0f0;
+  font-size: 1.2em;
+  z-index: 1;
+}
+nav {
+  background: var(--bg-color);
+  padding: 10px 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+nav ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  justify-content: center;
+}
+nav li {
+  margin: 0 15px;
+}
+nav a {
+  text-decoration: none;
+  color: var(--text-color);
+  font-weight: bold;
+}
+nav a:hover {
+  color: var(--primary-color);
+}
+.section {
+  padding: 60px 20px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+.section:nth-child(even) {
+  background: #f9f9f9;
+}
+.section h2 {
+  color: var(--primary-color);
+  text-align: center;
+  margin-bottom: 20px;
+}
+.skills ul, .languages ul, .contact ul {
+  list-style: none;
+  padding: 0;
+}
+.skills li, .languages li, .contact li {
+  margin: 10px 0;
+  font-size: 1.1em;
+}
+.portfolio img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+  margin-top: 15px;
+}
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #eaeaea;
+  font-size: 0.9em;
+}
+@media (min-width: 600px) {
+  nav ul {
+    justify-content: flex-end;
+    padding-right: 40px;
+  }
+  header h1 { font-size: 4em; }
+}
+</style>
+</head>
+<body>
+<nav data-aos="fade-down">
+  <ul>
+    <li><a href="#home">Accueil</a></li>
+    <li><a href="#about">À propos</a></li>
+    <li><a href="#skills">Compétences</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#languages">Langues</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<header id="home">
+  <div>
+    <h1>Abderrahmen Mhamdi</h1>
+    <p>Étudiant en soins infirmiers (1ère année, UPSAT Tunis)</p>
+  </div>
+</header>
+
+<section id="about" class="section" data-aos="fade-up">
+  <h2>À propos</h2>
+  <p><strong>Nom :</strong> Abderrahmen Mhamdi</p>
+  <p><strong>Statut :</strong> Étudiant en première année de soins infirmiers à UPSAT Tunis</p>
+  <p><strong>Nationalité :</strong> Tunisien</p>
+</section>
+
+<section id="skills" class="section" data-aos="fade-up">
+  <h2>Compétences</h2>
+  <ul>
+    <li>Soins de base</li>
+    <li>Communication patient</li>
+    <li>Travail en équipe</li>
+    <li>Apprentissage continu</li>
+  </ul>
+</section>
+
+<section id="portfolio" class="section" data-aos="fade-up">
+  <h2>Portfolio</h2>
+  <p><strong>Stage en hôpital :</strong> Expérience pratique en milieu hospitalier lors de stage formatif.</p>
+  <p><strong>Projet santé communautaire :</strong> Participation à un projet de sensibilisation en santé publique.</p>
+  
+
+<section id="languages" class="section" data-aos="fade-up">
+  <h2>Langues</h2>
+  <ul>
+    <li>Arabe (🇹🇳 natif)</li>
+    <li>Français (🇫🇷 courant)</li>
+    <li>Anglais (🇬🇧 courant)</li>
+    <li>Allemand (🇩🇪 intermédiaire)</li>
+  </ul>
+</section>
+
+<section id="contact" class="section" data-aos="fade-up">
+  <h2>Contact</h2>
+  <ul>
+    <li><i class="fas fa-envelope"></i> Email : abderrahmen@example.com</li>
+    <li><i class="fab fa-instagram"></i> Instagram : @abderrahmen.m</li>
+    <li><i class="fab fa-facebook-f"></i> Facebook : /abderrahmen.m</li>
+    <li><i class="fab fa-whatsapp"></i> WhatsApp : +21660000000</li>
+    <li><i class="fab fa-telegram"></i> Telegram : @abderrahmen_m</li>
+  </ul>
+</section>
+
+<footer>
+  &copy; 2025 Abderrahmen Mhamdi - Tous droits réservés.
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+<script>
+  AOS.init();
+</script>
+</body>
+</html>
